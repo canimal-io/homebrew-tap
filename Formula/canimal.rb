@@ -1,7 +1,7 @@
 class Canimal < Formula
   desc "Command-line tool and MCP server for the Canimal CAN-USB"
   homepage "https://docs.canimal.io/products/can_to_usb/canimal_tool/"
-  version "1.3.1"
+  version "1.3.0"
 
   # canimal update runs both.
   depends_on "dfu-util"
@@ -11,21 +11,21 @@ class Canimal < Formula
   on_macos do
     on_arm do
       url "https://docs.canimal.io/firmware/can-usb/#{version}/canimal-macos-arm64"
-      sha256 "ad6ea9e9a78cef5a6c636ea2ce56744010432c72c3613f1cebf4a3821207fbff"
+      sha256 "0d13e6c764d6ae9e5c9b6ec226c5371a402beb1d83d308c9ee95ab0eaf97cf45"
     end
     on_intel do
       url "https://docs.canimal.io/firmware/can-usb/#{version}/canimal-macos-x86_64"
-      sha256 "639cbe45e7da949fe524a72535d4f2f6076d6ded9e08cbd1f890a5b01dce8d66"
+      sha256 "b4e2b3722c7654ab815656c4384b283cbec6615846800a27205ba2847e906df5"
     end
   end
   on_linux do
     on_arm do
       url "https://docs.canimal.io/firmware/can-usb/#{version}/canimal-linux-arm64"
-      sha256 "30624c746fca3c42b81d71a1cf6a01a05146f31075a1c6442e0b8df8c55078bd"
+      sha256 "2150510ecfc97d2e740dd75050c9a76b0cb3c20f4208e6bd595b4a5125c582cc"
     end
     on_intel do
       url "https://docs.canimal.io/firmware/can-usb/#{version}/canimal-linux-x86_64"
-      sha256 "fe3b9764fdc6c8fec1cd657b8ff53d48e172d0cf9c547cef4093bb75b1c37708"
+      sha256 "225d473c29104eb5727531f0ffc4398490b8d9057605ef6e9bdcc9f5fdc305a9"
     end
   end
 
